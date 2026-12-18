@@ -8,6 +8,7 @@ RUN chown node:node /app
 
 COPY --chown=node:node package.json ./
 COPY --chown=node:node package-lock.json ./
+COPY --chown=node:node vendor ./vendor
 
 RUN npm install
 
