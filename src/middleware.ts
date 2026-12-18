@@ -1,4 +1,4 @@
-import { validateKeyHash } from "@tezos-x/octez.js-utils"
+import { validateAccountHash } from "@tezos-x/octez.js-utils"
 import { Request, Response, NextFunction } from "express"
 
 import env from "./env"
@@ -41,7 +41,7 @@ const validateAddress = (req: Request, res: Response, next: NextFunction) => {
     })
   }
 
-  if (validateKeyHash(address) !== 3) {
+  if (validateAccountHash(address) !== 3) {
     return res.status(400).send({
       status: "ERROR",
       message: `The address '${address}' is invalid`,

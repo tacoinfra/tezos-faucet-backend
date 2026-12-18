@@ -20,8 +20,9 @@
   },
   "homepage": "https://github.com/oxheadalpha/tezos-faucet-backend#readme",
   "dependencies": {
-    "@tezos-x/octez.js-signer": "^0.9.0",
-    "@tezos-x/octez.js": "^0.9.0",
+    "@tezos-x/octez.js": "file:vendor/octez.js/tezos-x-octez.js-26.0.0.tgz",
+    "@tezos-x/octez.js-signer": "file:vendor/octez.js/tezos-x-octez.js-signer-26.0.0.tgz",
+    "@tezos-x/octez.js-utils": "file:vendor/octez.js/tezos-x-octez.js-utils-26.0.0.tgz",
     "axios": "^1.12.2",
     "body-parser": "^1.20.2",
     "dotenv": "^17.2.2",
@@ -34,5 +35,16 @@
     "@types/node": "^20.4.6",
     "nodemon": "^3.1.10",
     "typescript": "^5.1.6"
+  },
+  "overrides": {
+    "@tezos-x/octez.js": "file:vendor/octez.js/tezos-x-octez.js-26.0.0.tgz",
+    "@tezos-x/octez.js-core": "file:vendor/octez.js/tezos-x-octez.js-core-26.0.0.tgz",
+    "@tezos-x/octez.js-utils": "file:vendor/octez.js/tezos-x-octez.js-utils-26.0.0.tgz",
+    "@tezos-x/octez.js-rpc": "file:vendor/octez.js/tezos-x-octez.js-rpc-26.0.0.tgz",
+    "@tezos-x/octez.js-local-forging": "file:vendor/octez.js/tezos-x-octez.js-local-forging-26.0.0.tgz",
+    "@tezos-x/octez.js-michel-codec": "file:vendor/octez.js/tezos-x-octez.js-michel-codec-26.0.0.tgz",
+    "@tezos-x/octez.js-michelson-encoder": "file:vendor/octez.js/tezos-x-octez.js-michelson-encoder-26.0.0.tgz",
+    "@tezos-x/octez.js-http-utils": "file:vendor/octez.js/tezos-x-octez.js-http-utils-26.0.0.tgz",
+    "@tezos-x/octez.js-signer": "file:vendor/octez.js/tezos-x-octez.js-signer-26.0.0.tgz"
   }
 }
